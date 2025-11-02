@@ -1,0 +1,39 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  /* gap: 158px; */
+  align-items: center;
+  padding: 50px 150px;
+}
+
+.hero,
+.banner {
+  background-image: url(../images/Hero-bg.png);
+  height: 100vh;
+}
+.inter-normal {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.raleway-abnormal {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.logo {
+  font-weight: 900;
+  color: #4e47ff;
+  font-size: 34px;
+  font-family: "Inter";
+  /* padding: 50px 150px; */
+}
+.sign-up {
+  background-color: #4e47ff;
+  color: #ffffff;
+  padding: 12px 36px;
+  border: 1px solid #4e47ff;
+  border-radius: 8px;
+  font-weight: bold;
+}

@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f5f8ff;
+}
+
+.banner {
+  background-color: #ffffff;
+  text-align: center;
+}
+.banner div {
+  padding: 158px 268px 152px;
+}
+.raleway-abnormal {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.banner h3 {
+  font-family: "Raleway";
+  font-weight: bold;
+  font-size: 65px;
+  margin-bottom: 37px;
+}
+.action-section {
+  padding: 116px 126px 116px 174px;
+}
+.both-side {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.left-side {
+  width: 517px;
+}
+.left-side h3 {
+  font-family: "Raleway";
+  font-weight: bold;
+  font-size: 42px;
+  margin-bottom: 23px;
+}
+
+.left-side p {
+  font-family: "Raleway";
+  font-weight: 16px;
+  font-size: 24px;
+  color: rgba(37, 36, 50, 0.5);
+  margin-bottom: 23px;
+}
+.both-side {
+  margin-top: 116px;
+  margin-bottom: 116px;
+  margin-left: 185px;
+  margin-right: 115px;
+  gap: 220px;
+}
+.left-side {
+  padding-top: 63px;
+  padding-bottom: 63px;
+}
